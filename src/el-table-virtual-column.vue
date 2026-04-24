@@ -3,7 +3,10 @@
     v-bind="$attrs"
     v-on="$listeners"
     :type="getColumnType()"
-    :class-name="getClassName">
+    :class-name="getClassName"
+    :selectable="selectable"
+    :reserve-selection="reserveSelection"
+    >
     <!-- 列头部 -->
     <template slot="header" slot-scope="scope">
       <slot v-if="$scopedSlots['header']" name="header" v-bind="scope"></slot>
